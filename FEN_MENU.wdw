@@ -1,0 +1,72 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_MENU
+ major_version : 26
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_MENU
+ identifier : 0x2a422082015c6bf1
+ internal_properties : BgAAAAYAAABG7I5TDNEvwKi43w/q8uJmAjXImHkPW2EHI95+ro7emQ7zw3tKCR9Ui6w5mhP5bck7jlkYo/G9uTuhy44nQaiMRX02UPxrsw6/pz8xfAu3n2EpBnq3tg3tGu1AnerVPmyGM6pEXoY31LpmOTwNTi8mjDP0b2K/8lqKLyPTQiCdrKQ7Exzb3Wr+52A+zA3thFlXAcrgAQjXKN/NvN5OQEbnbcD80DRlJfLPjtR4K6tzKwaAatSg8cBFE+EsU3gs3dLyYdPTjHLKfD++Xeh44fM7xVjo/x0QGMIxa3HYkvBPhvSpdJlDkEZZxDRsE7s9BzJN4YWeW30UEjRYBVOrVq4h152NwnmMrWIHcsTpGJoHP7QHCd5/WLbrV0b2fEb2W0jxSuha4KGy4BUGkELysfD3wTA5V7kwC8SRT8PxXkCwPrlSzL55Ij2XM++MnOAgnLCY7TogheXGvLybV0G/SdMUbXe3dEZ0LH7VP+3Y2QsFPokiKrcZkiBBLMWnZ0EOcmrWrBRmnEEqNu4FQqriIeJxa5dT0zTGSnYkshH41iGHZWFGfcVOpfku0+i7m/HhkcjDvvKCM54VjBTNgvDsfF7qnk5MDSAmJTebtTCS3uPJ4NqOvfSI6lKuO1QKumrgQtc7zw==
+ controls :
+  -
+    name : BTN_SansNom1
+    identifier : 0x2a42208c019c9236
+    internal_properties : BgAAAAYAAAAPsPIZaFJWO3kWZMtIUTVIjH2fZxv79SMA7fupSGcnSXpTzi86CKpyMBLd5wepuifNFokZcSEyR3VruyTsZzSwHqmXl9yB9bVVVVSxiGqf9hRCjtnYozHMG4oK4E7+M8yqvPg2CbZZ8Amn8A/mmX1X20IyDzRzCgbaCDBK1dlHEMZkntSYijHDphju1IHfPeWZHT1ZwRI3TSN2lr0rBzPld+rYd2ALdfNNKJVA0RC/AQDTj7gkT2TTySLwwtk6pJWXPZuzbP7ijLZKX5BjehNO15LGSF1YcAoipvRBBm+ujtLEtBEC9kK2pB1ByFEjacKu51k2lckbgPrjMgVRWuby1nr1bJ0YGfaqrr1Pr/d5jnfOCs74sduF2y63FwBhz+kp8I3W9+bu2D0x3D4Y5rjnqLQidj47TLlqrKBj1fdYaNcosZxC8uwV1YRbpaeKfhnA31sFX/8yWm7q08+PxLHY3Dir+2NJwPkHdcqsOGwhi7diPermnRAq6x7jaRoqK4Iz2jMnu6bn3jyVRRMwGsGzGjQMHzMurX+Yuro8+8/2Uf0NZNbWgVzvS2E714FU5NNnAj0l88CkekZDGrByeEshZqOSQzRYAhBvMiAAVGAPFS7tBp4cbR9s0igc7vRGFDCxYlvCUhm4jLHW0HtzQ0LtlKxs8H6XWEq+rU/ZLQp8UhFRAgjGc5S8soA7TAZD1MOieAclmTfy1C0DTeUyIB5dRsUEdv2CfXax5eojfBs=
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        type : 161
+        enabled : false
+  -
+    name : SAI_SansNom1
+    identifier : 0x2a42209001aca11a
+    internal_properties : BgAAAAYAAAAYL7Jqqo5B0Wh5HKXPUtI/hxzF/keFpAbW2yliSAeP5UczBpxfDOEcfmDcb+9pvCvnKO/A/Ro9AWlh8k4CLxX8WSXa7YZqh6FWFXjnhqyaTdUxHndf/bRhksPHfGcJdnGiQoGqyrEl/atif604NyJNrDJ4ZSJl+yZ92Rg3oLdv3A9rF9W6tT88Rj1zfTITBUWqc3m/NKJ9KeW10dGPR5SWU83JdB7gW8mhDbxQcihIehjPtJrn0lfCKKaNKXgg5j+joGD/+95S9Tnnahiy0fy/DUEHbEpHsXTz8nsSYgN/EPSeuYvzvxNFez27Rmo49ESzUgm60F2URbuBHMpPJ7tC+jev+eDe5qqCOzB1dcqo/YhkJ//qQId4AGdowi6eTqLv4abxoi+Cyjn746NJCHaoQ6ghyAFJwb0B4ejZDNnBLtRDCizWz3PiBKnue3yIO06n4r++yOyDbQXQfzs10c5Rl5xdDGdhcVhs5VaPg029dsZMN1pMwmdg0uE/3M+s6jie1GJNK9rGjkWI2wNoxqUcW4tDkNjVXWABu6WdMqoWpl6SJoSkkGxT5YfmEI0u64J6C1YJ5vw6qMz/jbQyNwMaMRHt4M7wnqDdqhX0vyowCoeXpDV35ik3ybN3A3hUk9C+9rmzZmI4bo7H5pC38UIiNojHWgDpaxAz0i1jV3Avie/ewz6vLF9MKvGP0n/K/5O3f5B3bTO9i+aBcoRBFd2A/a30OKCS5a3YnjDo49Z+P0xHF58mJzFfGeaNQZYfyMx7F59Jr26ZD9bFhDOJkIuVz4rpOH+AYbh5MVR6ShBWuNUioNAxEytUs77Bw/iyQTSdzehQlwpsB3zpCt/lMLXWPEPvGe5oBMayck2RsobonrvWtazdUm5NfGXoRgtU50nrGRQ4TY7lcAB6kSsgoAmxh5Fu74oq10Ks7jU6Us31puCO35se4GqdcXsH/3WrgwG1kTs8avETh9dtoGFEpE4+Hf2wYQr4oRwi+2aTRKcdQHym2Td2hdYTlvFzlU7c7FKHoqoZ17FBQ6kJflUHSQrdwCExU0p90L+7IE+b1xtu+cQYUjG47R8f25IZ6Cph3bNXFOkHeBa++P4bLst4qn435MObS2RIf6cKYKqBHjKGUoPRi9219YTKbvNvGmFS85Btw4SvV4B8HmgIUspnIihKEawOAt36
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : BgAAAAYAAABd4biPtdLQOwfUFiqrit8H4xfGqKyz9t6VLxCUnNZRQiLPVs82PZNE+UVdKRzjizyeuKyRur85gNMUfqplpmtNDnQWQla9zo+GH9+1EfUJ6w17Dn/egD/gv+Hhywk8c9unIdzEp7EHgaAqD28w7Agveg4u19PBcKGZtQ==
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : BgAAAAYAAAA67fgqjL+BlNW0l7RVb9QHekfVEUcR8SpB62EFBVueAPYoi1/j/aXUAO/gLLyCTVuQazFai314Ui0SG0rWW0oZm0BFICoRFAhcTeX8
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1+
+      PROCEDURE MaFenêtre()
+   -
+     type : 230
+     enabled : false
+ code_parameters :
+  internal_properties : BgAAAAYAAAAwjDLmDSZ0H1P68nJIeNfqR9EvRjU/K+sVcM1T6rhVNr+VTV1mZ/rmoweYbFDZUhBGcv8UsxlDxVCOnb2U/SQOvlGWzNby3/w/V+ppSymxv+Vh
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x1a422079000446f4
+  internal_properties : BgAAAAYAAAAa2Zm8J9E/zh+/WIrVvz1fER/So3PB0gjQuxc1xKQVWY4ZDm5lfg==
+custom_note :
+ internal_properties : BgAAAAYAAAC68/W0/adbG0nFCRhrE42B5HRnbDzVHaz86sSQyxlBk7I=
+rad :
+ internal_properties : BgAAAAYAAABoAN7PLpwJW3EiA7WVZdCA5EwrCA1rvutcDHooMWKe

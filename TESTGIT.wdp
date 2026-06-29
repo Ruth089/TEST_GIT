@@ -1,0 +1,77 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : TESTGIT
+ major_version : 26
+ minor_version : 0
+ type : 4097
+ description : ""
+ subtype : 0
+project :
+ identifier : 0x0
+ internal_properties : BgAAAAYAAAA6c39E6IKcrLnY5ONLzRD6TZNS38tIjALxGqXYFOtZ2cznFWeBLgsJ2V+Abx1dQiaE8/Nn2R4EtaJ/xQFhVkFj9bI8emOvkkXc+yt502lbMmdYSWV9Ml6PjT0nwu136xgqI2+7EodpaFfhidfgFoadauI93SlBu00ZHHyY1vIa9pVNBkufXZyZEbNW60Y+WZIBfF7BFpo0j9/Fe9+fULul9hdRKf6euKwjysVvxSybZayHIuy4hKEG9srtcbBnCZniXP2fLZD1lIPLtcFT8g7gZL81djH9Kk7TAkQ9O9H9PCFA2xo/wdlzbCddPwDW8FRNSHM+QpovBgr/hh9ggOKK6Mj+zkMjRT8IcH/33/VWL7T0hP4p1wYAcl63IeHzLd3sQJ+TrGbfdStq2HDq7WUy/Sy7tV4U+++Gq6+vGCW/A7ylzCny5jL4nq1cjHvEessVRU8hcjF1xUpGonsDQC2UePqGfklJ4+eDPqAiwLDWEEIZSm/uUo1nJJFZMFKeMtOYAXa2QVvKmrVyPCuzXbuji4nqFQaglFQhNtxYvYG80UJH9Aj//0xumH0jjJoaasFdxKqaknJ19y0ZS1tG8eUiyCi9MaGTgkS1xSLKXrS22S1ZFHQGDIvKDYAQF7f8e7xSQuFSL4StQ20ZUfzUvSfLNiuNm9UTDeZmsZB9yzK1fnUfh5978K2tfn+L632F+wkxzL9Pd/Rhfldx7LcDY9Uvw3fMJSCrFFBQb9j3o8Nu2rVeOxv5DJujszq6pauxKn/LETDGKFdjXfYQClsozGoo1Bv2HOL8pmfB1aPprgMXvx7vdQaMPgEgU3DC/GmO0I6nk5fJnpjffCe9lbbV4RRm0Ushq6Y4fmvBjRUALf6CghzwuCvi9Q8wZ0xZZNBEmQSTi57Yri5RM96zhSDk4AdneIUAe5LvRHay8lXxk2Uu+DFNysxcPjQ7EhYj+N5RycLVVNXfyZClL7gDAr5fBgTVYGpxKFP1rsGIFLkfuA12LuPLkW82FAbRvTxfjmosLUxwxUYVtUTFEc/Sm+i3fDOR/po+681c5ymdmsFopPi2SNfi418T/lH3DiN7GxYBQCZD2XVdIGT9kArkkLK8iGN3rKUk0pwJ9XP0l5jn/7EICjEpeIx50ztZuhTet2aND37fxqj2vlU3hmgaoQ1uoCi7Kp3gVuN8LINfLwamn3war2mKOQYaA7tbyVhUFW7dfoFY4C8gXEy2002yp+xAECY9OMq3MP6cz6XdwijNX85qIszwGRbd+yVoZXp+STgesY7RIEe3CGoJ6+djosGm5sGgxdGVUtyFYUclenS0W9f+jxuPbuUPcdYlt/tkse1BrNGBe3f0e/TyguuRctedA0Fh6AdDEn1lqDRdsLN6Pl+A/w54C+AKUdvt+voo/4c158dftz0hnyk3zaF+bJIpKvyC6v3quzUjvL6ZLrwZjLf+crRwFzFpRAhcKCoGurjwuaczlrwop9t/SowGfU/9QYhrpVmDQgBWxMw39WDpgbRjkaVTqWdV+AcO/a96YmPv2vtK0tnR6zuPq+hkEHAQmlKVb/ShnE60QP8wEfh9k6ZATn64vswmbGjyfsixYlUPRw1KElhfUfkaWvd1mZDGLkP4i/H9hD+ZLEE5N5WlYkoKYtpgvrsog01YmFY+sEZieX4QX4YZKRJ0xM1iUZzL5C/YCYcdhS26wzZMruRTYuGyjDn+yZA3zweN1EYOF8O04mNXwTd1obgO8KzhLFcaBfu+sfMhkK96tI9neEuu7JQBiC+8nxi7voDd5FfCaJE7GM6hfMZlLZnept+rx2gYrTVJ5k4tiSDTyMa68VrDcEFcTUioffpdgoFQCg==
+ configurations :
+  -
+    name : Exécutable Windows 32 bits
+    internal_properties : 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
+    configuration_id : 4006232273754411574
+    type : 1
+    generation_name : TESTGIT.exe
+    version : {}
+    language : 1
+ elements :
+  identifier : 0x4a421fbb0005623b
+  elements :
+   -
+     name : FEN_MENU
+     identifier : 0x4a42208202276c01
+     internal_properties : BgAAAAYAAAABc7/rNJFxdMryHT63ErkCHav4iQuduHmjMzCuNJv2FC40RpuK4B0A1oSvyOsPqBME
+     physical_name : .\FEN_MENU.wdw
+     type : 2
+  other_elements : []
+  analysis : ..\..\PRODUCTION\gestion-de-log\Gestion_de_Log.ana\Gestion_de_Log.wda
+  net_assemblies : []
+  uwp_api : []
+  external_components : []
+  internal_components : []
+ data_directory : <RepExeOuRepDonneesCommun>
+ common_generation_directory : true
+ languages :
+  - fr-FR
+ code_elements :
+  type_code : 0
+  p_codes :
+   -
+     type : 196621
+   -
+     type : 196627
+     enabled : false
+  orphans :
+   -
+     name : Exécutable Windows 32 bits
+     identifier : 0x4a421fbb0006623b
+     code_elements :
+      type_code : 159
+      p_codes :
+       -
+         type : 196628
+       -
+         type : 196629
+       -
+         type : 196631
+       -
+         type : 196630
+       -
+         type : 196632
+ code_parameters :
+  internal_properties : BgAAAAYAAAA6ih3UbgNXHwTtiPSFUEj+2fi/m7v4QV2rqidAupM=
+rad :
+ internal_properties : BgAAAAYAAABhIL0UXeZmxDJxY3Xy0Q==
+project_explorer :
+ explorer_type : project
+resources :
+ string_res :
+  identifier : 0x0
+  internal_properties : BgAAAAYAAAAnMYFQ1bL/vz9ehh7L22SNNSlIzGTOI8h5F/WtgDNP
+custom_note :
+ internal_properties : BgAAAAYAAAAd98VSJfHHqE3P0QHwrwdhn7ig8dWBR6valpUTgnAMTVXiDg==
